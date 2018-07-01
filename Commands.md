@@ -1,0 +1,1 @@
+Commands or previously called "Actions" are small functions provided by Gesturefy, which can be bound to certain kinds of gestures. Some of them have further settings or require additional permissions.
