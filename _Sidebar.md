@@ -1,7 +1,7 @@
-* Home
-* API Limitations
-* * Illegal URL
+# Home
+# API Limitations
+## Illegal URL
 
 ***
 
-* Commands
+Commands
