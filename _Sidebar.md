@@ -5,3 +5,5 @@
 &nbsp;&nbsp;&nbsp;**[Illegal URL](https://github.com/Robbendebiene/Gesturefy/wiki/Illegal-URL)**
 
 **[Commands](https://github.com/Robbendebiene/Gesturefy/wiki/Commands)**
+
+&nbsp;&nbsp;&nbsp;**[Send message to other addon](https://github.com/Robbendebiene/Gesturefy/wiki/Send-message-to-other-addon)**
