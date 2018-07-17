@@ -7,3 +7,5 @@
 **[Commands](https://github.com/Robbendebiene/Gesturefy/wiki/Commands)**
 
 &nbsp;&nbsp;&nbsp;**[Send message to other addon](https://github.com/Robbendebiene/Gesturefy/wiki/Send-message-to-other-addon)**
+
+**[Blacklist](https://github.com/Robbendebiene/Gesturefy/wiki/Blacklist)**
