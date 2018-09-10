@@ -8,6 +8,15 @@ _Add-on ID:_ `simple-tab-groups@drive4ik`<br>
 _Message:_ `{ "action": "open-manage-groups" }`<br>
 _Parse message:_ On
 
+- The following configuration will focus the next sibling tab without expanding its children in [Tree Style Tab](https://github.com/piroor/treestyletab). Visit the [Tree Style Tab API](https://github.com/piroor/treestyletab/wiki/API-for-other-addons) for more information.<br>
+_Add-on ID:_ `treestyletab@piro.sakura.ne.jp`<br>
+_Message:_ `{
+  "type": "focus",
+  "tab": "nextSibling",
+  "silently": true 
+}`<br>
+_Parse message:_ On
+
 ### How to find out the Addon ID
 
 There are several ways to find out the ID of an Add-on.
