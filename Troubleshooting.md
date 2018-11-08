@@ -1,6 +1,6 @@
 ## Troubleshooting
 
-This page contains common problems and its typicall solutions.
+This page contains common problems and and their causes.
 
 - [Gesturfy is not working at all.](#gesturfy-is-not-working-at-all)
 - [The context menu opens after performing a gesture.](#the-context-menu-opens-after-performing-a-gesture)
@@ -10,11 +10,13 @@ This page contains common problems and its typicall solutions.
 
 ### Gesturfy is not working at all.
 
-There are some websites where Gesturefy cannot work due to the design of the add-on ecosystem. Please ensure to try out Gesturefy on a website that is not listed below before considering it as not working:
+There are some websites and urls where Gesturefy cannot work due to the design of the add-on ecosystem. Please ensure to try out Gesturefy on a website that is not listed below before considering it as not working:
 - [addons.mozilla.org](https://addons.mozilla.org), [testpilot.firefox.com](https://testpilot.firefox.com)
 - internal pages like `about:config`, `about:addons` etc.
-- add-on related pages normally starting with `moz-extension://`
+- add-on related pages normally starting with `moz-extension://*`
 - custom newtab- and homepages like Speed Dial
+- any website's source code (`view-source:*`)
+- on active reader mode
 - other pages listed under [Illegal URLs](https://github.com/Robbendebiene/Gesturefy/wiki/Illegal-URL) except local files
 
 ***
