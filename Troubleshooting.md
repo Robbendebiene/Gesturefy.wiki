@@ -1,6 +1,6 @@
 ## Troubleshooting
 
-This page contains common problems and and their causes.
+This page contains common problems and their causes.
 
 - [Gesturfy is not working at all.](#gesturfy-is-not-working-at-all)
 - [The context menu opens after performing a gesture.](#the-context-menu-opens-after-performing-a-gesture)
