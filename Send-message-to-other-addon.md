@@ -17,6 +17,11 @@ _Message:_ `{
 }`<br>
 _Parse message:_ On
 
+- The following configuration will open a new temporary container from the [Temporary Containers](https://addons.mozilla.org/en/firefox/addon/temporary-containers/) add-on.<br>
+_Add-on ID:_ `{c607c8df-14a7-4f28-894f-29e8722976af}`<br>
+_Message:_ `{ "method": "createTabInTempContainer" }`<br>
+_Parse message:_ On
+
 ### How to find out the Addon ID
 
 There are several ways to find out the ID of an Add-on.
