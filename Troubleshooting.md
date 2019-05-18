@@ -11,7 +11,7 @@ This page contains common problems and their causes.
 ### Gesturfy is not working at all.
 
 There are some websites and urls where Gesturefy cannot work due to the design of the add-on ecosystem. Please ensure to try out Gesturefy on a website that is **not** listed below before considering it as not working:
-- [addons.mozilla.org](https://addons.mozilla.org), [testpilot.firefox.com](https://testpilot.firefox.com)
+- [addons.mozilla.org](https://addons.mozilla.org), [testpilot.firefox.com](https://testpilot.firefox.com) and several more which you can find on [MDN](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts)
 - internal pages like `about:config`, `about:addons` etc.
 - add-on related pages normally starting with `moz-extension://*`
 - custom newtab- and homepages like Speed Dial
