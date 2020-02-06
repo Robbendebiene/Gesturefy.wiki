@@ -3,3 +3,4 @@ Commands or previously called "Actions" are small functions provided by Gesturef
 
 ## Advanced commands:
 - [Send message to other addon](https://github.com/Robbendebiene/Gesturefy/wiki/Send-message-to-other-addon)
+- [Execute user script](https://github.com/Robbendebiene/Gesturefy/wiki/Execute-user-script)
