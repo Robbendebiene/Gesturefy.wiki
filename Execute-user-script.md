@@ -20,41 +20,45 @@ Visit [MDN](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Con
 
 ### Examples:
 
-* **Go to root URL**<br>
-`window.location = "/"`
+**Go to root URL**
 
-* **Scroll left and right (for wheel Gestures)**<br>
-Scroll right: `document.scrollingElement.scrollLeft += 15`<br>
-Scroll left: `document.scrollingElement.scrollLeft -= 15`
+    window.location = "/"
+<br>
 
+**Scroll right** (useful for Wheel Gestures)
 
+    document.scrollingElement.scrollLeft += 15
+**Scroll left** (useful for Wheel Gestures)
 
-* **Hide element on page**<br>
+    document.scrollingElement.scrollLeft -= 15
+<br>
 
-      // define global history variable
-      if (!window._elementHidingHistory) window._elementHidingHistory = [];
+**Hide element on page**
 
-      // push current element state to history
-      window._elementHidingHistory.push({
-        targetElement: TARGET,
-        originalValue: TARGET.style.getPropertyValue("display"),
-        originalPriority: TARGET.style.getPropertyPriority("display"),
-      });
-      // hide element
-      TARGET.style.setProperty("display", "none", "important");
+    // define global history variable
+    if (!window._elementHidingHistory) window._elementHidingHistory = [];
 
-* **Undo hide element**<br>
+    // push current element state to history
+    window._elementHidingHistory.push({
+      targetElement: TARGET,
+      originalValue: TARGET.style.getPropertyValue("display"),
+      originalPriority: TARGET.style.getPropertyPriority("display"),
+    });
+    // hide element
+    TARGET.style.setProperty("display", "none", "important");
 
-      // check if global history variable is defined and not empty
-      if (window._elementHidingHistory && window._elementHidingHistory.length > 0) {
-        // get last history entry
-        const elementHidingHistoryEntry = window._elementHidingHistory.pop();
-        // show element
-        elementHidingHistoryEntry.targetElement.style.removeProperty("display");
-        // apply original display styles if any
-        elementHidingHistoryEntry.targetElement.style.setProperty(
-	      "display",
-	      elementHidingHistoryEntry.originalValue,
-	      elementHidingHistoryEntry.originalPriority
-        );
-      }
+**Undo hide element**
+
+    // check if global history variable is defined and not empty
+    if (window._elementHidingHistory && window._elementHidingHistory.length > 0) {
+      // get last history entry
+      const elementHidingHistoryEntry = window._elementHidingHistory.pop();
+      // show element
+      elementHidingHistoryEntry.targetElement.style.removeProperty("display");
+      // apply original display styles if any
+      elementHidingHistoryEntry.targetElement.style.setProperty(
+	    "display",
+	    elementHidingHistoryEntry.originalValue,
+	    elementHidingHistoryEntry.originalPriority
+      );
+    }
