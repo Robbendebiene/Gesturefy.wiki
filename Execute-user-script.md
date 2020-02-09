@@ -9,13 +9,16 @@ This is an advanced command that executes custom JavaScript code in the current 
 
 ### Where is the danger?
 In JavaScript every global function is essentially a property of the window object and thus can be overwritten by any JavaScript code that is running on the webpage. This is great if you want to tamper with the page, but in return also means that the page can tamper with your code.
-
 This does not mean that the webpage can do anything it couldn't have done without your code. So there is no real danger. It may break your code, make it behave differently or read your function parameters, but that's it. The last part is the main reason you shouldn't include any sensitive data in you script.
 
 Visit [MDN](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/Content_scripts#Using_eval_in_content_scripts) for an example.
 
-### Developer Information:
+### Target frame:
+By default the script code is injected into the frame from which the gesture originates. This means the user script can only access variables from the frame's scope. If your code needs to process globally, you can work around this by changing the _Target frame_ setting to _All frames_ and using the [postMessage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) to communicate between the different frames.
 
+### User script API:
+The current user script implementation is very rudimentary and does not provide any additional API.
+The only additional feature is the global `TARGET` variable, which holds a reference to the HTML element where the gesture started.
 
 
 ### Examples:
