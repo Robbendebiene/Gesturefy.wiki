@@ -18,9 +18,27 @@ This does not mean that the webpage can do anything it couldn't have done withou
 By default the script code is injected into the frame from which the gesture originates. This means the user script can only access variables from the frame's scope. If your code needs to process globally, you can work around this by changing the _Target frame_ setting to _All frames_ and using the [postMessage API](https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage) to communicate between the different frames.
 
 ### User script API:
-The current user script implementation is very rudimentary and does not provide any additional API.
-The only additional feature is the global `TARGET` variable, which holds a reference to the HTML element where the gesture started.
 
+The global `TARGET` variable holds a reference to the HTML element where the gesture started. The _target frame_ option should be set to _source frame_ in order to work reliably.
+
+Additionally Gesturefy exposes some methods from the Webextension API to user scripts.
+This is a subset of the [tabs](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/tabs#Functions) and [windows](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/windows#Methods) functions. Every function returns a Promise that will be resolved with the appropriate value. The methods can be accessed via `API.%NAMESPACE%.%FUNCTION NAME%();`. The following example will get the currently active tab: `API.tabs.query({active: true});`
+
+**Exposed tabs functions:**
+
+* query
+* create
+* remove
+* update
+* move
+
+**Exposed windows functions:**
+
+* get
+* getCurrent
+* create
+* remove
+* update
 
 ### Examples:
 
@@ -66,3 +84,18 @@ The only additional feature is the global `TARGET` variable, which holds a refer
 	    elementHidingHistoryEntry.originalPriority
       );
     }
+
+**Close right tab**
+
+	const queryTabs = API.tabs.query({
+	  hidden: false,
+ 	  currentWindow: true
+	});
+
+	queryTabs.then((tabs) => {
+ 	 const activeTabIndex = tabs.findIndex(tab => tab.active === true);
+	 const nextTab = tabs[activeTabIndex + 1]
+	 if (nextTab) {
+	   API.tabs.remove(nextTab.id);
+	 }
+	});
