@@ -19,7 +19,7 @@ By default the script code is injected into the frame from which the gesture ori
 
 ### User script API:
 
-The global `TARGET` variable holds a reference to the HTML element where the gesture started. The _target frame_ option should be set to _source frame_ in order to work reliably.
+The global `TARGET` variable holds a reference to the HTML element where the gesture started. The _target frame_ option should be set to _source frame_ if your script relies on the `TARGET` variable.
 
 Additionally Gesturefy exposes some methods from the Webextension API to user scripts.
 This is a subset of the [tabs](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/tabs#Functions) and [windows](https://developer.mozilla.org/docs/Mozilla/Add-ons/WebExtensions/API/windows#Methods) functions. Every function returns a Promise that will be resolved with the appropriate value. The methods can be accessed via `API.%NAMESPACE%.%FUNCTION NAME%();`. The following example will get the currently active tab: `API.tabs.query({active: true});`
