@@ -6,6 +6,8 @@
 
 &nbsp;&nbsp;&nbsp;**[Missing incognito permission](https://github.com/Robbendebiene/Gesturefy/wiki/Missing-incognito-permission)**
 
+**[Matching Algorithm](https://github.com/Robbendebiene/Gesturefy/wiki/Matching-Algorithm)**
+
 **[Commands](https://github.com/Robbendebiene/Gesturefy/wiki/Commands)**
 
 &nbsp;&nbsp;&nbsp;**[Send message to other addon](https://github.com/Robbendebiene/Gesturefy/wiki/Send-message-to-other-addon)**
