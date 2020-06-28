@@ -22,7 +22,7 @@ Below you will see some example gestures where the **Strict** algorithm does not
 
 ![pros](https://user-images.githubusercontent.com/13716661/85927298-6f05ff00-b8a5-11ea-9a38-94ce356a2bb3.png)
 
-**Cons:** You cannot make use of length differences in your gestures, because the algorithm cannot distinguish them, thus it will treat all the following gestures as a similar:
+**Cons:** You cannot make use of length differences in your gestures, because the algorithm cannot distinguish them, thus it will treat all the following gestures as similar:
 
 ![cons](https://user-images.githubusercontent.com/13716661/85943467-8fc76680-b930-11ea-9a02-74b0aebc675d.png)
 
