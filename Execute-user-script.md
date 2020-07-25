@@ -42,11 +42,6 @@ This is a subset of the [tabs](https://developer.mozilla.org/docs/Mozilla/Add-on
 
 ### Examples:
 
-**Go to root URL**
-
-    window.location = "/"
-<br>
-
 **Scroll right** (useful for Wheel Gestures)
 
     document.scrollingElement.scrollLeft += 15
