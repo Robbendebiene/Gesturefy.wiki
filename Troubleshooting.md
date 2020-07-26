@@ -4,7 +4,6 @@ This page contains common problems and their causes.
 
 - [Gesturfy is not working at all.](#gesturfy-is-not-working-at-all)
 - [The context menu opens after performing a gesture.](#the-context-menu-opens-after-performing-a-gesture)
-- [Settings and gestures get reset or lost.](#settings-and-gestures-get-reset-or-lost)
 
 ***
 
@@ -26,14 +25,4 @@ There are two advanced settings that can prevent Gesturefy from suppressing the 
 
 Search for `dom.event.contextmenu.enabled` and make sure that the property is set to true.
 If that does not help and you are on Linux or MacOS also check that `ui.context_menus.after_mouseup` is set to true.
-
-***
-
-### Settings and gestures get reset or lost.
-This problem can occur if Firefox sync is enabled and Gesturefy is installed on a different device with different settings. Manually configuring Gesturefy on every device should do the trick, if not then you might try out the following procedure:
-1. Uninstall Gesturefy from all devices except from your main device
-2. Force Sync on all devices
-3. Setup your settings and gestures on your main device
-4. Force Sync on your main device
-5. Force Sync on your other devices
 
