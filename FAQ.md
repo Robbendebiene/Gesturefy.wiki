@@ -1,6 +1,6 @@
 ## Frequently asked questions
 
-- [Does Gesturefy collect any private data or statistics?](#)
+- [Does Gesturefy collect any private data or statistics?](#does-gesturefy-collect-any-private-data-or-statistics)
 - [Where and how can I support Gesturefy?](#where-and-how-can-i-support-gesturefy)
 
 ***
