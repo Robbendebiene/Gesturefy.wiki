@@ -11,5 +11,5 @@ Gesturefy only stores your configuration locally and does not collect nor send a
 ### Where and how can I support Gesturefy?
 
 - Leave a kind review on the [Mozilla Add-ons Page](https://addons.mozilla.org/firefox/addon/gesturefy/reviews/?src=search)
-- Contribute to the project either by submitting ideas or code here on [Github](https://github.com/Robbendebiene/Gesturefy) or translations on [Crowdin](https://crowdin.com/project/gesturefy)
+- Help translate Gesturefy on [Crowdin](https://crowdin.com/project/gesturefy)
 - [Donate here](https://www.betterplace.org/f35594)
