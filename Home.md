@@ -1,3 +1,6 @@
+
+[FAQ](https://github.com/Robbendebiene/Gesturefy/wiki/FAQ)
+
 [Troubleshooting](https://github.com/Robbendebiene/Gesturefy/wiki/Troubleshooting)
 
 &nbsp;&nbsp;&nbsp;[Illegal URL](https://github.com/Robbendebiene/Gesturefy/wiki/Illegal-URL)
