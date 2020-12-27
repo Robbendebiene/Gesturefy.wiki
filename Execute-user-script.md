@@ -94,3 +94,7 @@ This is a subset of the [tabs](https://developer.mozilla.org/docs/Mozilla/Add-on
 	   API.tabs.remove(nextTab.id);
 	 }
 	});
+
+### More user scripts:
+
+[Click here to view all issues that deal with user scripts.](https://github.com/Robbendebiene/Gesturefy/issues?q=label%3Auserscript+)
