@@ -16,4 +16,4 @@
 
 &nbsp;&nbsp;&nbsp;**[Execute user script](https://github.com/Robbendebiene/Gesturefy/wiki/Execute-user-script)**
 
-**[Blacklist](https://github.com/Robbendebiene/Gesturefy/wiki/Blacklist)**
+**[Exclusions](https://github.com/Robbendebiene/Gesturefy/wiki/Exclusions)**
