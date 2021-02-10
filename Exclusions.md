@@ -1,6 +1,6 @@
-## Blacklist
+## Exclusions
 
-The blacklist can be used to disable Gesturefy on certain domains via URL match patterns.
+Exclusions can be used to disable/exclude Gesturefy on certain domains via URL match patterns.
 
 ### URL match pattern:
 A match pattern is composed of: `<scheme>://<host><path>`, where for example
