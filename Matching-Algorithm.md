@@ -12,7 +12,7 @@ This requires you to draw roughly the same shape that you've recorded previously
 
 ### Algorithm: Shape-Independent
 This only compares the directions or angles of the gesture segments and does not take their lengths into account.
-From the algorithm's perspective you only senses the direction you are moving and not how long you are moving in one direction or another.
+From the algorithm's perspective you only sense the direction you are moving but not how long you are moving in one direction or another.
 
 ### Differences
 
