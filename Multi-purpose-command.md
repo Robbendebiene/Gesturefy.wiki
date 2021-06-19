@@ -1,11 +1,14 @@
 ## Multi purpose command
+
+<img align="right" src="https://user-images.githubusercontent.com/13716661/122645056-8c685480-d118-11eb-985f-4c5a45df28ad.png">
+
 This command takes a sequence of commands, which are then run one after another till the first command succeeds.
 
 ### Use cases:
 This command allows you to use the same gesture for multiple different contextual actions.
 
-**This means:**
-* remember viewer gestures by grouping similar or seldom used commands (their conditions should be exclusive)
+**Benefits:**
+* remember fewer gestures by grouping similar or seldom used commands (their conditions may overlap but should not be identical at best they are exclusive)
 * provide fallbacks for commands that might do nothing in certain conditions
 * create alternating commands
 
