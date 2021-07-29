@@ -95,6 +95,14 @@ This is a subset of the [tabs](https://developer.mozilla.org/docs/Mozilla/Add-on
 	 }
 	});
 
+**Search image url with Google**
+
+	if (TARGET.src) {
+	 API.tabs.create({
+	  url: 'https://www.google.com/search?q=' + TARGET.src
+	 });
+	}
+
 ### More user scripts:
 
 [Click here to view all issues that deal with user scripts.](https://github.com/Robbendebiene/Gesturefy/issues?q=label%3Auserscript+)
