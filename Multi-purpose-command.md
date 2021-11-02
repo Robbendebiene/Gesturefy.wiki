@@ -23,5 +23,9 @@ This command allows you to use the same gesture for multiple different contextua
 ### When does a command succeed?
 There is no single answer to that question since it depends on the command. Every command has different conditions and many of them e.g. "Close Tab" or "New Tab" will never fail respectively always succeed. If you think a command should fail when it does not and this command is not listed below feel free to create an issue.
 
+#### User scripts
+User scripts can call `return false;` to indicate that they failed, while every other return value indicates success.
+The user script command will also be treated as unsuccessful if the script fails with any kind of error.
+
 ### Current limitations:
 * Page back/forth commands cannot fail which still makes `Page Back` > `Close Tab` impossible. (issue #69)
