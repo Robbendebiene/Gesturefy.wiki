@@ -3,6 +3,7 @@
 <img align="right" src="https://user-images.githubusercontent.com/13716661/122645056-8c685480-d118-11eb-985f-4c5a45df28ad.png">
 
 This command takes a sequence of commands, which are then run one after another till the first command succeeds.
+Therefore ultimately only **one of the commands will take effect**.
 
 ### Use cases:
 This command allows you to use the same gesture for multiple different contextual actions.
