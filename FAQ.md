@@ -24,7 +24,7 @@ For a temporary installation (will be uninstalled on browser restart)
 1. click the "load temporary add-on" button
 1. choose the `manifest.json` inside Gesturefy's `src` directory
 
-For a permanent installation
+For a permanent installation (requires [Firefox Developer Edition](https://www.mozilla.org/de/firefox/developer/))
 1. zip everything inside Gesturefy's `src` directory
 1. got to `about:addons` 
 1. click the "gear" icon button and select "Install add-on from file"
