@@ -2,12 +2,12 @@
 
 This page contains common problems and their causes.
 
-- [Gesturfy is not working at all.](#gesturfy-is-not-working-at-all)
+- [Gesturefy is not working at all.](#gesturefy-is-not-working-at-all)
 - [The context menu opens after performing a gesture.](#the-context-menu-opens-after-performing-a-gesture)
 
 ***
 
-### Gesturfy is not working at all.
+### Gesturefy is not working at all.
 
 Firefox can block add-ons on certain domains so called "quarantined domains". You have to [grant the permissions manually](https://support.mozilla.org/kb/quarantined-domains) if you want to use Gesturefy on these sites.
 
