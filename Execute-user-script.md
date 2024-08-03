@@ -30,6 +30,9 @@ This is a subset of the [tabs](https://developer.mozilla.org/docs/Mozilla/Add-on
 * create
 * remove
 * update
+* duplicate
+* goBack
+* goForward
 * move
 
 **Exposed windows functions:**
