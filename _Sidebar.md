@@ -8,6 +8,8 @@
 
 &nbsp;&nbsp;&nbsp;**[Missing incognito permission](https://github.com/Robbendebiene/Gesturefy/wiki/Missing-incognito-permission)**
 
+&nbsp;&nbsp;&nbsp;**[Missing local files permission](https://github.com/Robbendebiene/Gesturefy/wiki/Missing-local-files-permission)**
+
 **[Matching Algorithm](https://github.com/Robbendebiene/Gesturefy/wiki/Matching-Algorithm)**
 
 **[Commands](https://github.com/Robbendebiene/Gesturefy/wiki/Commands)**
